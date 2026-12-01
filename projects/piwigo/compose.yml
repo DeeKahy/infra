@@ -1,7 +1,7 @@
 services:
   piwigo:
     build: .
-    image: fklub-piwigo:16.4.0-php8.5.12
+    image: fklub-piwigo:16.4.0-php8.5.13
     container_name: piwigo
     restart: unless-stopped
     # Stay on the default bridge. A new network could pick a subnet that clashes with the AAU network.
